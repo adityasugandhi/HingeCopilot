@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.productivity</string>
+
+    <!-- Privacy Permissions -->
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Hinge Copilot needs Apple Events permission to automate keyboard and mouse input for sending messages.</string>
+
+    <key>NSSystemAdministrationUsageDescription</key>
+    <string>Hinge Copilot needs system administration permission to monitor global hotkeys.</string>
+
+    <key>NSAccessibilityUsageDescription</key>
+    <string>Hinge Copilot needs Accessibility permission to:
+• Monitor global hotkeys (⌥⌘H)
+• Automate mouse clicks and keyboard input
+• Interact with the iPhone Mirroring window</string>
+
+    <key>NSScreenCaptureDescription</key>
+    <string>Hinge Copilot needs Screen Recording permission to capture screenshots from the iPhone Mirroring window for text extraction.</string>
+
+    <key>NSInputMonitoringUsageDescription</key>
+    <string>Hinge Copilot needs Input Monitoring permission to detect the hotkey trigger and automate typing.</string>
+
+    <!-- App Transport Security -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>localhost</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+            </dict>
+        </dict>
+    </dict>
+
+    <!-- Enable Hardened Runtime with exceptions -->
+    <key>com.apple.security.automation.apple-events</key>
+    <true/>
+
+    <!-- Application Category -->
+    <key>LSUIElement</key>
+    <false/>
+</dict>
+</plist>

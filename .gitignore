@@ -1,0 +1,39 @@
+# Xcode
+.DS_Store
+*.xcuserstate
+*.xcworkspace
+!*.xcworkspace/contents.xcworkspacedata
+xcuserdata/
+DerivedData/
+.build/
+Pods/
+
+# Swift Package Manager
+.swiftpm/
+*.swiftpm
+Package.resolved
+
+# Build products
+*.app
+*.dSYM.zip
+*.dSYM
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
